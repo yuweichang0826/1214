@@ -54,17 +54,3 @@ class SimpleMLP:
 
             if (epoch + 1) % 2000 == 0:
                 print(f"epoch={epoch + 1}, loss={total_loss / len(samples):.6f}")
-
-
-if __name__ == "__main__":
-    samples = [[0.0, 0.0], [0.0, 1.0], [1.0, 0.0], [1.0, 1.0]]
-    labels = [0.0, 1.0, 1.0, 0.0]
-
-    model = SimpleMLP(input_size=2, hidden_size=4)
-    model.train(samples, labels)
-
-    print("\nPredictions:")
-    for x in samples:
-        probability, _ = model.predict(x)
-        print(f"{x} -> {probability:.4f}")
-
