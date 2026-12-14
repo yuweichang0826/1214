@@ -1,0 +1,11 @@
+# 敏感設定與金鑰
+apikey.py
+.env
+
+# Python 編譯快取與測試暫存
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Jupyter Notebook 檢查點
+.ipynb_checkpoints/
